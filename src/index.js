@@ -1,17 +1,24 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import React from 'react'
+import ReactDom from 'react-dom/client';
+import './index.css'
+import bookDetails from './booksData';
+import Book from './Book'
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+const root = ReactDom.createRoot(document.getElementById('root'));
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+root.render(<BookList />);
+
+function BookList(){
+    const getBook = (given_id) => console.log(bookDetails.find(items => items.id == given_id))
+    return (
+        <>
+            <h1>Top 5 recommended Books</h1>
+            <section className="booklist">
+            {
+                bookDetails.map(items => <Book {...items} key={items.id} find={getBook} />)
+            }
+            </section>
+        </>
+        
+    )
+}
