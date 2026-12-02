@@ -64,6 +64,6 @@ h1{
 
     .book img{
         height: auto;
-        min-width: none;
+        min-width: 20%;
     }
 }
