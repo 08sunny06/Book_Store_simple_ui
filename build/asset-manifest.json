@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9935af5f.css",
+    "main.js": "/static/js/main.deb412af.js",
+    "static/media/meditation.jpg": "/static/media/meditation.0386a58915824852f7be.jpg",
+    "static/media/brainBooster.jpg": "/static/media/brainBooster.084f205f9c5b092cb1bb.jpg",
+    "static/media/youCan.jpg": "/static/media/youCan.10a18d11f16ebffd0d02.jpg",
+    "static/media/indianPolity.jpg": "/static/media/indianPolity.6912f3228356c1d9c3c0.jpg",
+    "static/media/parmer.jpg": "/static/media/parmer.ba26ae2e37e53fc78d8b.jpg",
+    "static/media/psychoMoney.jpg": "/static/media/psychoMoney.41ed28d572b4aabafbb4.jpg",
+    "index.html": "/index.html",
+    "main.9935af5f.css.map": "/static/css/main.9935af5f.css.map",
+    "main.deb412af.js.map": "/static/js/main.deb412af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9935af5f.css",
+    "static/js/main.deb412af.js"
+  ]
+}
